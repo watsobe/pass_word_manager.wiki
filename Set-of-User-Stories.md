@@ -1,4 +1,21 @@
 #  Set of user stories to achieve MVP1
 
 # Outcome
-An MVP solution 
+_An MVP solution that will allow users to securely store sensitive credentials that include UIDs, passwords, keys, and associated resources._
+
+# User Stories
+
+## Input Table
+
+**User Story Title: Input fields and table used to capture user credentials
+**Priority: [TBD1]
+**Level of Effort (LOE) Estimate: [TBD1_LOE]
+
+**As a** Software Engineer,
+**I want to** build and input form that captures user input into a table,
+**So  that I ** can capture the users credentials to convert into secure hashes.
+
+**Acceptance Criteria (AC), or Exit Criteria (EC)**
+**Given** quick setup of input data and data store table,
+**When** built,
+**Then** table can be sent to hashing function for securing users credentials.
