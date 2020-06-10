@@ -5,6 +5,18 @@ _An MVP solution that will allow users to securely store sensitive credentials t
 
 # User Stories
 
+## [PASS-011] - Create basic web app
+
+LOE: 1 hr
+
+As a web developer,
+I want to build the basic client-side MVC web app,
+So that I can implement the UI/UX for the PASS app
+
+AC:
+* Run the web app and see a basic web page into which to build the PASS app
+* ...
+
 ## Input Form
 
 **User Story Title**: Input fields and table used to capture user credentials
