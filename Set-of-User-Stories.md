@@ -5,7 +5,7 @@ _An MVP solution that will allow users to securely store sensitive credentials t
 
 # User Stories
 
-## Input Table
+## Input Form
 
 **User Story Title**: Input fields and table used to capture user credentials
 **Priority**: [TBD1]
