@@ -7,9 +7,9 @@ _An MVP solution that will allow users to securely store sensitive credentials t
 
 ## Input Table
 
-**User Story Title: Input fields and table used to capture user credentials
-**Priority: [TBD1]
-**Level of Effort (LOE) Estimate: [TBD1_LOE]
+**User Story Title**: Input fields and table used to capture user credentials
+**Priority**: [TBD1]
+**Level of Effort (LOE) Estimate: [TBD1_LOE]**
 
 **As a** Software Engineer,
 **I want to** build and input form that captures user input into a table,
