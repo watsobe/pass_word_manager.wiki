@@ -20,7 +20,7 @@ AC:
 ## [PASS-012] - Wireframe out the basic web app
 *Build HTML Structure
 
-LOE: 2 hr
+LOE: 1.5 hr
 
 As a web developer,
 build basic web app wireframe.
