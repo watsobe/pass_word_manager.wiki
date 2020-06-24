@@ -17,6 +17,17 @@ AC:
 * Run the web app and see a basic web page into which to build the PASS app
 * ...
 
+[PASS-012] - Wireframe out the basic web app
+*Build HTML Structure
+
+LOE: 2 hr
+
+As a web developer,
+build basic web app wireframe.
+
+AC:
+* Capture major components of Web page
+
 ## [PASS-013] Architectural Diagram - Develop Flow Diagrams
 
 LOE: 2 hr
