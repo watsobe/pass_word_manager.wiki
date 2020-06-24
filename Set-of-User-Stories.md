@@ -17,7 +17,7 @@ AC:
 * Run the web app and see a basic web page into which to build the PASS app
 * ...
 
-[PASS-012] - Wireframe out the basic web app
+## [PASS-012] - Wireframe out the basic web app
 *Build HTML Structure
 
 LOE: 2 hr
