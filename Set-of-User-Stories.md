@@ -17,6 +17,18 @@ AC:
 * Run the web app and see a basic web page into which to build the PASS app
 * ...
 
+## [PASS-013] Architectural Diagram - Develop Flow Diagrams
+
+LOE: 2 hr
+
+As an Engineer,
+I want to build the basic flow diagram,
+So that I can provide the best UX
+
+AC:
+* verify all decision points ingress and egress
+* ...
+
 ## Input Form
 
 **User Story Title**: Input fields and table used to capture user credentials
