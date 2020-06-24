@@ -28,6 +28,37 @@ build basic web app wireframe.
 AC:
 * Capture major components of Web page
 
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
+   "http://www.w3.org/TR/html4/strict.dtd">
+<HTML>
+    <HEAD>
+        <TITLE>Securing Your Accounts</TITLE>
+    </HEAD>
+    <BODY>
+        <H1>Password and Accounts Management</H1>
+        <IMG SRC=..\image.jpg><BR>
+        <P>Accounts Management Page!!</P>
+        <TABLE border="1" width="70%">
+          <TR>
+            <TD><B>Name:</B></TD>
+            <TD>{{obj.name}}</TD>
+          </TR>
+          <TR>
+            <TD><B>City:</B></TD>
+            <TD>{{obj.city}}</TD>
+          </TR>
+          <TR>
+            <TD><B>State:</B></TD>
+            <TD>{{obj.state}}</TD>
+          </TR>          
+          <TR>
+            <TD><B>Rank:</B></TD>
+            <TD>{{obj.rank}}</TD>
+          </TR>
+        </TABLE>
+    </BODY>
+</HTML>
 ## [PASS-013] Architectural Diagram - Develop Flow Diagrams
 
 LOE: 2 hr
