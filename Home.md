@@ -1,4 +1,4 @@
-# Welcome To The pass_word_manager Wiki!
+# Welcome To The Personal Password Manager Wiki!
 
 _I certainly know how difficult it is to remember all my web accounts with **strong** passwords. To try to recall this information is frustrating, especially when you need this information now! As a last resort, you enevitably reset or recreate a new strong password. By the time you need to use it again, you forget this new password. So, this viscious cycle begins again. Ugh!_
 
