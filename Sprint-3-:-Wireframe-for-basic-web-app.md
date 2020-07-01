@@ -2,13 +2,12 @@
 
 <HTML>
     <HEAD>
-        <TITLE>Securing Your Accounts</TITLE>
+        <H1>Securing Your Accounts</H1>
     </HEAD>
     <BODY>
-        <H1>Password and Accounts Management</H1>
+        <H2>Password and Accounts Management</H2>
         <IMG SRC="https://user-images.githubusercontent.com/25227237/86294322-4db55380-bbc2-11ea-9ee4-f11212970d77.jpg"><BR>
-![](https://user-images.githubusercontent.com/25227237/86294322-4db55380-bbc2-11ea-9ee4-f11212970d77.jpg)
-        <P>Accounts Management Page!</P>
+        <H2>Accounts Management Page!</H2>
         <TABLE border="1" width="70%">
           <TR>
             <TD><B>First Name:</B></TD>
