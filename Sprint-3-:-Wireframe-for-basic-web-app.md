@@ -7,6 +7,7 @@
     <BODY>
         <H1>Password and Accounts Management</H1>
         <IMG SRC=..\logo_graphic.jpg><BR>
+![](https://user-images.githubusercontent.com/25227237/86294322-4db55380-bbc2-11ea-9ee4-f11212970d77.jpg)
         <P>Accounts Management Page!</P>
         <TABLE border="1" width="70%">
           <TR>
