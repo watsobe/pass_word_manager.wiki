@@ -1,5 +1,5 @@
 # Welcome To The pass_word_manager Wiki!
 
-_I certainly know how difficult it is to remember all my web accounts with strong passwords. To try to recall this information is frustrating, especially when you need this information now! As a last resort, you enevitably reset or recreate a new strong password. By the time you need to use it again, you forget this new password; so this viscious cycle begins again. Ugh!_
+_I certainly know how difficult it is to remember all my web accounts with **strong** passwords. To try to recall this information is frustrating, especially when you need this information now! As a last resort, you enevitably reset or recreate a new strong password. By the time you need to use it again, you forget this new password; so this viscious cycle begins again. Ugh!_
 
 _This project is used to all allow user to securely store there passwords for personal use. Each week we will update this project and its code and Kanban board to demonstrate how to use agile software development in order to realize an MVP outcome desired._
