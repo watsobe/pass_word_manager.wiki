@@ -1,0 +1,1 @@
+![](https://github.com/watsobe/pass_word_manager/files/4928231/pwd_man_arch_diag_v2.pdf)
