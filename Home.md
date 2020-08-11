@@ -14,12 +14,13 @@ The purpose of this project is to create an application that will allow a user t
 ### SOFTWARE - What it does
 Setup SW:  
 * create Database, if required.
-* test db connectivity and print
-* build table and rows  
+* tests db connectivity and print
+* builds table and rows  
 
 Main Block:
-* Establishes Database/Table connections  
-* Builds Welcome screen and user options menu
+* handles Administrator Authentication
+* establishes Database/Table connections  
+* builds Welcome screen and user options menu
 * calls modular functions based on user entry  
 
 Modules:  
