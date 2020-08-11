@@ -17,12 +17,13 @@ Setup SW:
 * test db connectivity and print
 * build table and rows  
 
-Main Block:  
+Main Block:
+* Establishes Database/Table connections  
 * Builds Welcome screen and user options menu
 * calls modular functions based on user entry  
 
 Modules:  
-* create new entry, _new_pwd.py_
+* creates new Table entries in password vault, _new_pwd.py_
 * view all passwords, _searchall.py_
 * delete select accounts, _delete.py_
 * exit application
