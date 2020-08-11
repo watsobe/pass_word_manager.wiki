@@ -15,7 +15,7 @@ The purpose of this project is to create an application that will allow a user t
 Setup SW:
 * create Database, if required.
 * test db connectivity and print
-* build table and rows
+* build table and rows  
 Main Block:
 * Builds Welcome screen and user options menu
 * calls modular functions based on user entry
