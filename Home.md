@@ -9,19 +9,19 @@ I certainly know how difficult it is to remember all my web accounts, especially
 Hi I'm **Benjamin Watson** (Ben), a Cyber Security Engineer and budding programmer.
 
 ### OUTCOME - Solution expected to achieve.
-The purpose of this project is to create an application that will allow a user to store passwords on their personal computer. The Personal Password Manager Application allows the user to save a web address, a username, and a password for an unlimited number of entries (upper limit defined by available capacity). The user will have the ability to retrieve all entries, create new entries, and delete specific entries.
+The purpose of this project is to create an application that will allow a user to store passwords on their personal computer. The Personal Password Manager Application allows the user to save a web address, a username, and a password for an unlimited number of entries _(upper limit defined by available capacity)_. The user will have the ability to retrieve all entries, create new entries, and delete specific entries.
 
 ### SOFTWARE - What it does?
-Setup SW:
+Setup SW:  
 * create Database, if required.
 * test db connectivity and print
 * build table and rows  
 
 Main Block:  
-
 * Builds Welcome screen and user options menu
 * calls modular functions based on user entry
-* - create new entry, _new_pwd.py_
-* - view all passwords, _searchall.py_
-* - delete select accounts, _delete.py_
-* - exit application
+Modules:  
+* create new entry, _new_pwd.py_
+* view all passwords, _searchall.py_
+* delete select accounts, _delete.py_
+* exit application
