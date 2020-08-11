@@ -19,7 +19,7 @@ Setup SW:
 
 Main Block:  
 * Builds Welcome screen and user options menu
-* calls modular functions based on user entry
+* calls modular functions based on user entry  
 Modules:  
 * create new entry, _new_pwd.py_
 * view all passwords, _searchall.py_
