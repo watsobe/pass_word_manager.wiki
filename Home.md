@@ -16,7 +16,9 @@ Setup SW:
 * create Database, if required.
 * test db connectivity and print
 * build table and rows  
-Main Block:
+
+Main Block:  
+
 * Builds Welcome screen and user options menu
 * calls modular functions based on user entry
 * - create new entry, _new_pwd.py_
