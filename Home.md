@@ -1,7 +1,15 @@
-# Welcome To The Personal Password Manager Wiki!
+# WELCOME TO THE PERSONAL PASSWORD MANAGER WIKI!
 
-_I certainly know how difficult it is to remember all my web accounts with **strong** passwords. To try to recall this information is frustrating, especially when you need this information now! As a last resort, you enevitably reset or recreate a new strong password. By the time you need to use it again, you forget this new password. So, this viscious cycle begins again. Ugh!_
+INTRODUCTION
+_I certainly know how difficult it is to remember all my web accounts, especially when using **strong** passwords. To try to recall this information is frustrating, especially when you need this information now! As a last resort, you enevitably reset or recreate a new strong password. By the time you need to use it again, you forget this new password. So, this viscious cycle begins again. Ugh!_
 
 ![password manager](https://user-images.githubusercontent.com/25227237/86290525-90276200-bbbb-11ea-959d-e2b50f8f53b5.jpg)
 
-_The purpose of this project is to create an application that will allow a user to store passwords on their personal computer. The Personal Password Manager Application allows the user to save a web address, a username, and a password for an unlimited number of entries (upper limit defined by available capacity). The user will have the ability to retrieve all entries, create new entries, and delete specific entries._
+WHOAMI
+Hi I'm **Benjamin Watson** (Ben), a Cyber Security Engineer and budding programmer.
+
+OUTCOME - Solution expected to achieve.
+The purpose of this project is to create an application that will allow a user to store passwords on their personal computer. The Personal Password Manager Application allows the user to save a web address, a username, and a password for an unlimited number of entries (upper limit defined by available capacity). The user will have the ability to retrieve all entries, create new entries, and delete specific entries.
+
+SOFTWARE - What it does?
+This Application is a culmination of module objects design to 
