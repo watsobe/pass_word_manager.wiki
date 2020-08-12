@@ -21,6 +21,6 @@ c.execute("""CREATE TABLE passwords
 
 ################################################  
 #TABLE CLEANUP SCRIPT  
-###############################################
-#c.execute("DROP TABLE passwords")			# Fresh Start **CLEAR TABLE
+###############################################  
+#c.execute("DROP TABLE passwords")			# Fresh Start **CLEAR TABLE  
 #conn.commit()
