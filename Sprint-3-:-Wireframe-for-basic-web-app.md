@@ -1,3 +1,25 @@
+## [PASS-020] - Solutions Architecture
+
+LOE: 3.5 hr
+
+As a solution architect,
+I want to define and describe the architecture  of a basic password manager system,
+So that I can describe the system and it's parts
+
+AC:
+* define and describe a password manager system and it's parts  
+
+## [PASS-021] - UX Flow Diagram
+
+LOE: 4.5 hr
+
+As a project manager,
+I want to diagram the path taken by a prototypical user of the Password manager 
+So that understand the steps towards a successful outcome
+
+AC:  
+* Outline core paths a user follows to successful store retrieve, store and delete passwords  
+
 <!DOCTYPE HTML>
 
 <HTML>
