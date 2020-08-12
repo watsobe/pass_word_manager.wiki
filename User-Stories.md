@@ -1,7 +1,6 @@
-#  Set of user stories to achieve MVP
+# Set of user stories to achieve MVP
 
-# Outcome
-_A Minimal Viable Product solution that will allow users to store sensitive credentials that include UIDs, passwords/keys, and associated resources._
+_A Minimal Viable Product (MVP) solution that will allow users to store sensitive credentials that include UIDs, passwords/keys, and associated resources._  
 
 # User Stories
 
