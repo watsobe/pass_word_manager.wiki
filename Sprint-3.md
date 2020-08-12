@@ -1,4 +1,4 @@
-## [PASS-020] - Solutions Architecture
+## [PASS-030] - Solutions Architecture
 
 LOE: 3.5 hr
 
@@ -9,7 +9,7 @@ So that I can describe the system and it's parts
 AC:
 * define and describe a password manager system and it's parts  
 
-## [PASS-021] - UX Flow Diagram
+## [PASS-031] - UX Flow Diagram
 
 LOE: 4.5 hr
 
