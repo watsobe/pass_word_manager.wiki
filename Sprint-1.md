@@ -1,4 +1,4 @@
-# [PASS-011] - Brainwriting (Brainstorming)
+## [PASS-011] - Brainwriting (Brainstorming)
 
 LOE: 1.5 hr
 
@@ -9,7 +9,7 @@ So that I can stimulate creativity
 AC:  
 * Determine project idea(s)  
 
-# [PASS-012] - Come up with MVP to build
+## [PASS-012] - Come up with MVP to build
 
 LOE: 2.5 hr
 
