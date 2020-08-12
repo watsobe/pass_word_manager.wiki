@@ -23,6 +23,7 @@ Main Block:
 * builds Welcome screen and user options menu
 * calls modular functions based on user entry
 * quits application  
+
 Modules:  
 * creates new Table entries in password vault, _new_pwd.py_
 * view all passwords, _searchall.py_
