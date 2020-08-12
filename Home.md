@@ -21,10 +21,9 @@ Main Block:
 * handles Administrator Authentication
 * establishes Database/Table connections  
 * builds Welcome screen and user options menu
-* calls modular functions based on user entry  
-
+* calls modular functions based on user entry
+* quits application  
 Modules:  
 * creates new Table entries in password vault, _new_pwd.py_
 * view all passwords, _searchall.py_
 * delete select accounts, _delete.py_
-* exit application
