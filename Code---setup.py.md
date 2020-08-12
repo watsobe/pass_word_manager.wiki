@@ -1,9 +1,9 @@
 
 ################################################
-# PASSWORD MANAGER ver 8.5
-# setup.py
-# Create and establish DB connectivity
-# Benjamin Watson
+PASSWORD MANAGER ver 8.5
+setup.py
+Create and establish DB connectivity
+Benjamin Watson
 ###############################################
 
 import sqlite3					# import SQL module to use commands
@@ -20,7 +20,7 @@ c.execute("""CREATE TABLE passwords
 	password TEXT)""")
 
 ################################################
-# TABLE CLEANUP SCRIPT
+TABLE CLEANUP SCRIPT
 ###############################################
 #c.execute("DROP TABLE passwords")			# Fresh Start **CLEAR TABLE
 #conn.commit()
