@@ -20,4 +20,4 @@ So that understand the steps towards a successful outcome
 AC:  
 * Outline core paths a user follows to successful store retrieve, store and delete passwords
 
-[user_flow.pdf](https://github.com/watsobe/pass_word_manager/files/5060517/user_flow.pdf)
+![user_flow.pdf](https://github.com/watsobe/pass_word_manager/files/5060517/user_flow.pdf)
